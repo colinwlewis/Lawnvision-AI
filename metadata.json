@@ -1,0 +1,7 @@
+{
+  "name": "LawnVision Pro",
+  "description": "An AI-powered landscaping visualizer for professional landscapers and their clients to preview yard transformations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
